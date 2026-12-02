@@ -282,27 +282,27 @@ hr_num,season_hr_num,date,pitcher_name,video_title,video_url,status,confidence,r
 281,1,2026-04-03,Miles Mikolas,Field View: Shohei Ohtani's first homer of the season,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-04/03/1645e7d1-b429e67e-eebbdda9-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 282,2,2026-04-05,Foster Griffin,Shohei Ohtani's solo home run (2) ,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-04/05/3a3eede1-473a8356-147cf3f4-csvm-diamondgcp-asset-4000K.mp4,probable,0.80,title_matches_home_run
 283,3,2026-04-06,Joe Mantiply,Field View: Shohei Ohtani's solo home run,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-04/06/788285cb-f04671df-b52bdc52-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
-284,4,2026-04-11,Jack Leiter,,,missing,0.00,no_video_url
-285,5,2026-04-12,Jacob deGrom,,,missing,0.00,no_video_url
-286,6,2026-04-26,Hoby Milner,,,missing,0.00,no_video_url
-287,7,2026-05-12,Adrian Houser,,,missing,0.00,no_video_url
+284,4,2026-04-11,Jack Leiter,Field View: Shohei Ohtani's leadoff home run,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-04/11/c65d07bd-8c77935a-7021037c-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+285,5,2026-04-12,Jacob deGrom,Shohei Ohtani's leadoff home run (5),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-04/12/983c9f2f-8a57a9cb-77870b7a-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+286,6,2026-04-26,Hoby Milner,"Dave Roberts on Ohtani's homer run, Dodgers' 6-0 win",https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-04/26/5d5d1a86-16566d5e-9344c75d-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+287,7,2026-05-12,Adrian Houser,Field View: Shohei Ohtani's solo homer,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-05/12/55ba0fe1-5721a7be-13463c3c-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 288,8,2026-05-20,Randy Vásquez,Shohei Ohtani on giving himself a lead with homer,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-05/20/ef9bc828-1095ecae-c4d90e76-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
-289,9,2026-05-27,Tomoyuki Sugano,,,missing,0.00,no_video_url
-290,10,2026-05-29,Zack Wheeler,,,missing,0.00,no_video_url
-291,11,2026-06-06,Brent Suter,,,missing,0.00,no_video_url
+289,9,2026-05-27,Tomoyuki Sugano,"Shohei Ohtani's 111.3 mph, 424-foot leadoff home run",https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-05/27/0c92df13-d891b7b0-5d08591d-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+290,10,2026-05-29,Zack Wheeler,"Clayton Kershaw reacts to Muncy, Ohtani homers",https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-05/29/c46a3add-b49dcdff-667d5e07-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,review,0.30,interview_or_reaction
+291,11,2026-06-06,Brent Suter,Shohei Ohtani's two-run home run (11),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/06/897193a3-e40d879a-b915e301-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 292,12,2026-06-10,Gregory Soto,Field View: Shohei Ohtani's two-run home run,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/10/142d1fcc-cd1d32b4-2888bf15-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 293,13,2026-06-11,Mitch Keller,Shohei Ohtani's solo home run (13),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/11/5df867a1-a224f78c-4bf602ad-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 294,14,2026-06-13,Sean Burke,Shohei Ohtani's leadoff home run (14),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/13/cb91245d-130a716d-088f3991-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
-295,15,2026-06-16,Drew Rasmussen,,,missing,0.00,no_video_url
-296,16,2026-06-20,Andrew Kittredge,,,missing,0.00,no_video_url
+295,15,2026-06-16,Drew Rasmussen,Field View: Shohei Ohtani solo home run,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/16/4d4f12da-46ebc1d5-6b35faa9-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+296,16,2026-06-20,Andrew Kittredge,Shohei Ohtani's 114.6 mph home run,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/21/c04dce4f-9d7db1b7-cd96eae3-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 297,17,2026-06-22,Zebby Matthews,Shohei Ohtani's leadoff home run (17),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/22/8a1a162e-b9b24b7e-095f9e78-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 298,18,2026-06-29,Matt Krook,Field View: Shohei Ohtani's three-run home run,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-06/29/700967d0-2f3bb7ed-b6871842-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
-299,19,2026-07-06,Kyle Freeland,,,missing,0.00,no_video_url
-300,20,2026-07-07,Michael Lorenzen,,,missing,0.00,no_video_url
-301,21,2026-07-10,Eduardo Rodriguez,,,missing,0.00,no_video_url
-302,22,2026-07-12,Mitch Bratt,,,missing,0.00,no_video_url
-303,23,2026-07-28,Luis Castillo,,,missing,0.00,no_video_url
-304,24,2026-07-31,Jovani Morán,,,missing,0.00,no_video_url
+299,19,2026-07-06,Kyle Freeland,Shohei Ohtani's two-run home run (19),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-07/06/9004ee3b-6097b032-91cd5ba1-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+300,20,2026-07-07,Michael Lorenzen,Shohei Ohtani slugs his 300th career home run,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-07/07/ae924510-8501cb48-2834b926-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+301,21,2026-07-10,Eduardo Rodriguez,Shohei Ohtani's leadoff solo home run (21),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-07/10/ab303db2-9f4891a4-0418511f-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+302,22,2026-07-12,Mitch Bratt,Data Viz: Shohei Ohtani's leadoff home run ,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-07/12/23ddd713-ff787c17-72c7af79-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,review,0.30,analysis_not_play
+303,23,2026-07-28,Luis Castillo,Shohei Ohtani's 10th leadoff homer of the season (23),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-07/28/6a68fc08-3b56a2c1-29bcec60-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
+304,24,2026-07-31,Jovani Morán,Field View: Shohei Ohtani's two-run homer,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-07/31/d908dc5b-da1caee7-5a924c0b-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
 305,25,2026-08-05,Shota Imanaga,Field View: Shohei Ohtani's second homer of the game,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-08/05/795a56ff-c0d604bf-4a161f22-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,review,0.55,duplicate_url_same_game
 306,26,2026-08-05,Ryan Zeferjahn,Field View: Shohei Ohtani's second homer of the game,https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-08/05/795a56ff-c0d604bf-4a161f22-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,review,0.55,duplicate_url_same_game
 307,27,2026-08-12,Daniel Lynch IV,Shohei Ohtani's two-run home run (27),https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-08/12/50943846-debceda3-658dd630-csvm-diamondgcp-asset_1280x720_59_4000K.mp4,probable,0.80,title_matches_home_run
