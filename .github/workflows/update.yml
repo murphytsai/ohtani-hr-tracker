@@ -32,5 +32,10 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html ohtani_hrs_mlb.json ohtani_hrs.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "auto: daily sync Ohtani HR data and rebuild dashboard [skip ci]" && git push)
+          git add index.html ohtani_hrs_mlb.json ohtani_hrs.json video_audit_report.csv
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "auto: daily sync Ohtani HR data and rebuild dashboard [skip ci]"
+            git push
+          fi
